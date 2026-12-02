@@ -1,8 +1,8 @@
 {
   "source": "backyarddiscovery",
   "feed_schema": "bazaarvoice SyndicationFeed/5.6",
-  "feed_extract_date": "2026-11-30T00:00:00.000Z",
-  "generated_at": "2026-12-01T11:20:53.326Z",
+  "feed_extract_date": "2026-12-01T00:00:00.000Z",
+  "generated_at": "2026-12-02T11:19:23.384Z",
   "product_count": 375,
   "with_upc": 236,
   "with_mpn": 317,
@@ -6287,8 +6287,8 @@
       "model_numbers": [],
       "native_count": 38,
       "native_avg": 4.9211,
-      "syndicated_count": 49,
-      "syndicated_avg": 4.9184,
+      "syndicated_count": 50,
+      "syndicated_avg": 4.92,
       "removed": false
     },
     {
@@ -6911,10 +6911,10 @@
         "0752113504295"
       ],
       "model_numbers": [],
-      "native_count": 11,
-      "native_avg": 4.9091,
-      "syndicated_count": 49,
-      "syndicated_avg": 4.9184,
+      "native_count": 12,
+      "native_avg": 4.9167,
+      "syndicated_count": 50,
+      "syndicated_avg": 4.92,
       "removed": false
     },
     {
@@ -7281,10 +7281,10 @@
         "0752113504745"
       ],
       "model_numbers": [],
-      "native_count": 122,
-      "native_avg": 4.9098,
-      "syndicated_count": 135,
-      "syndicated_avg": 4.9111,
+      "native_count": 123,
+      "native_avg": 4.9106,
+      "syndicated_count": 136,
+      "syndicated_avg": 4.9118,
       "removed": false
     },
     {
@@ -7558,10 +7558,10 @@
         "0752113404229"
       ],
       "model_numbers": [],
-      "native_count": 44,
-      "native_avg": 4.9545,
-      "syndicated_count": 44,
-      "syndicated_avg": 4.9545,
+      "native_count": 45,
+      "native_avg": 4.9556,
+      "syndicated_count": 45,
+      "syndicated_avg": 4.9556,
       "removed": false
     },
     {
@@ -7731,10 +7731,10 @@
         "0752113504660"
       ],
       "model_numbers": [],
-      "native_count": 5,
-      "native_avg": 4.6,
+      "native_count": 6,
+      "native_avg": 4,
       "syndicated_count": 59,
-      "syndicated_avg": 4.8305,
+      "syndicated_avg": 4.7797,
       "removed": false
     },
     {
@@ -7778,8 +7778,8 @@
       "model_numbers": [],
       "native_count": 5,
       "native_avg": 5,
-      "syndicated_count": 135,
-      "syndicated_avg": 4.9111,
+      "syndicated_count": 136,
+      "syndicated_avg": 4.9118,
       "removed": false
     },
     {
@@ -7823,8 +7823,8 @@
       "model_numbers": [],
       "native_count": 3,
       "native_avg": 5,
-      "syndicated_count": 135,
-      "syndicated_avg": 4.9111,
+      "syndicated_count": 136,
+      "syndicated_avg": 4.9118,
       "removed": false
     },
     {
@@ -7869,7 +7869,7 @@
       "native_count": 17,
       "native_avg": 4.8824,
       "syndicated_count": 59,
-      "syndicated_avg": 4.8305,
+      "syndicated_avg": 4.7797,
       "removed": false
     },
     {
@@ -7914,7 +7914,7 @@
       "native_count": 9,
       "native_avg": 5,
       "syndicated_count": 59,
-      "syndicated_avg": 4.8305,
+      "syndicated_avg": 4.7797,
       "removed": false
     },
     {
@@ -7994,10 +7994,10 @@
         "0752113504660"
       ],
       "model_numbers": [],
-      "native_count": 28,
-      "native_avg": 4.7857,
+      "native_count": 27,
+      "native_avg": 4.8148,
       "syndicated_count": 59,
-      "syndicated_avg": 4.8305,
+      "syndicated_avg": 4.7797,
       "removed": false
     },
     {
@@ -8082,8 +8082,8 @@
       "model_numbers": [],
       "native_count": 2,
       "native_avg": 4.5,
-      "syndicated_count": 135,
-      "syndicated_avg": 4.9111,
+      "syndicated_count": 136,
+      "syndicated_avg": 4.9118,
       "removed": false
     },
     {
@@ -8112,10 +8112,10 @@
         "0752113504769"
       ],
       "model_numbers": [],
-      "native_count": 34,
-      "native_avg": 4.8529,
-      "syndicated_count": 60,
-      "syndicated_avg": 4.8333,
+      "native_count": 33,
+      "native_avg": 4.9697,
+      "syndicated_count": 61,
+      "syndicated_avg": 4.9016,
       "removed": false
     },
     {
@@ -8146,8 +8146,8 @@
       "model_numbers": [],
       "native_count": 15,
       "native_avg": 4.8667,
-      "syndicated_count": 60,
-      "syndicated_avg": 4.8333,
+      "syndicated_count": 61,
+      "syndicated_avg": 4.9016,
       "removed": false
     },
     {
@@ -10991,10 +10991,10 @@
         "0752113600096"
       ],
       "model_numbers": [],
-      "native_count": 11,
-      "native_avg": 4.7273,
-      "syndicated_count": 60,
-      "syndicated_avg": 4.8333,
+      "native_count": 13,
+      "native_avg": 4.7692,
+      "syndicated_count": 61,
+      "syndicated_avg": 4.9016,
       "removed": false
     },
     {
@@ -11055,8 +11055,8 @@
       "model_numbers": [],
       "native_count": 3,
       "native_avg": 5,
-      "syndicated_count": 135,
-      "syndicated_avg": 4.9111,
+      "syndicated_count": 136,
+      "syndicated_avg": 4.9118,
       "removed": false
     },
     {
@@ -11173,9 +11173,9 @@
         "0752113404212"
       ],
       "model_numbers": [],
-      "native_count": 10,
+      "native_count": 11,
       "native_avg": 5,
-      "syndicated_count": 10,
+      "syndicated_count": 11,
       "syndicated_avg": 5,
       "removed": false
     },
@@ -11249,8 +11249,8 @@
       "model_numbers": [],
       "native_count": 12,
       "native_avg": 5,
-      "syndicated_count": 26,
-      "syndicated_avg": 4.8846,
+      "syndicated_count": 25,
+      "syndicated_avg": 5,
       "removed": false
     },
     {
@@ -11277,10 +11277,10 @@
         "0752113600409"
       ],
       "model_numbers": [],
-      "native_count": 14,
-      "native_avg": 4.7857,
-      "syndicated_count": 26,
-      "syndicated_avg": 4.8846,
+      "native_count": 13,
+      "native_avg": 5,
+      "syndicated_count": 25,
+      "syndicated_avg": 5,
       "removed": false
     },
     {
@@ -11309,8 +11309,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 26,
-      "syndicated_avg": 4.8846,
+      "syndicated_count": 25,
+      "syndicated_avg": 5,
       "removed": false
     },
     {
@@ -11339,8 +11339,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 26,
-      "syndicated_avg": 4.8846,
+      "syndicated_count": 25,
+      "syndicated_avg": 5,
       "removed": false
     },
     {
@@ -11486,9 +11486,9 @@
       "mpns": [],
       "eans": [],
       "model_numbers": [],
-      "native_count": 14,
+      "native_count": 15,
       "native_avg": 5,
-      "syndicated_count": 14,
+      "syndicated_count": 15,
       "syndicated_avg": 5,
       "removed": false
     },
