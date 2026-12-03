@@ -1,8 +1,8 @@
 {
   "source": "backyarddiscovery",
   "feed_schema": "bazaarvoice SyndicationFeed/5.6",
-  "feed_extract_date": "2026-12-01T00:00:00.000Z",
-  "generated_at": "2026-12-02T11:19:23.384Z",
+  "feed_extract_date": "2026-12-02T00:00:00.000Z",
+  "generated_at": "2026-12-03T11:20:28.942Z",
   "product_count": 375,
   "with_upc": 236,
   "with_mpn": 317,
@@ -5051,8 +5051,8 @@
       "model_numbers": [],
       "native_count": 38,
       "native_avg": 4.7632,
-      "syndicated_count": 38,
-      "syndicated_avg": 4.7632,
+      "syndicated_count": 39,
+      "syndicated_avg": 4.7692,
       "removed": false
     },
     {
@@ -7731,10 +7731,10 @@
         "0752113504660"
       ],
       "model_numbers": [],
-      "native_count": 6,
-      "native_avg": 4,
-      "syndicated_count": 59,
-      "syndicated_avg": 4.7797,
+      "native_count": 7,
+      "native_avg": 4.1429,
+      "syndicated_count": 60,
+      "syndicated_avg": 4.7833,
       "removed": false
     },
     {
@@ -7868,8 +7868,8 @@
       "model_numbers": [],
       "native_count": 17,
       "native_avg": 4.8824,
-      "syndicated_count": 59,
-      "syndicated_avg": 4.7797,
+      "syndicated_count": 60,
+      "syndicated_avg": 4.7833,
       "removed": false
     },
     {
@@ -7913,8 +7913,8 @@
       "model_numbers": [],
       "native_count": 9,
       "native_avg": 5,
-      "syndicated_count": 59,
-      "syndicated_avg": 4.7797,
+      "syndicated_count": 60,
+      "syndicated_avg": 4.7833,
       "removed": false
     },
     {
@@ -7996,8 +7996,8 @@
       "model_numbers": [],
       "native_count": 27,
       "native_avg": 4.8148,
-      "syndicated_count": 59,
-      "syndicated_avg": 4.7797,
+      "syndicated_count": 60,
+      "syndicated_avg": 4.7833,
       "removed": false
     },
     {
@@ -9927,10 +9927,10 @@
       ],
       "eans": [],
       "model_numbers": [],
-      "native_count": 0,
-      "native_avg": null,
-      "syndicated_count": 38,
-      "syndicated_avg": 4.7632,
+      "native_count": 1,
+      "native_avg": 5,
+      "syndicated_count": 39,
+      "syndicated_avg": 4.7692,
       "removed": false
     },
     {
