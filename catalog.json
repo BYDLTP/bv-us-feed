@@ -1,8 +1,8 @@
 {
   "source": "backyarddiscovery",
   "feed_schema": "bazaarvoice SyndicationFeed/5.6",
-  "feed_extract_date": "2026-12-05T00:00:00.000Z",
-  "generated_at": "2026-12-06T11:17:22.007Z",
+  "feed_extract_date": "2026-12-06T00:00:00.000Z",
+  "generated_at": "2026-12-07T11:17:02.380Z",
   "product_count": 375,
   "with_upc": 236,
   "with_mpn": 317,
@@ -6288,10 +6288,10 @@
         "0752113504295"
       ],
       "model_numbers": [],
-      "native_count": 38,
-      "native_avg": 4.9211,
-      "syndicated_count": 50,
-      "syndicated_avg": 4.92,
+      "native_count": 39,
+      "native_avg": 4.8974,
+      "syndicated_count": 51,
+      "syndicated_avg": 4.902,
       "removed": false
     },
     {
@@ -6916,8 +6916,8 @@
       "model_numbers": [],
       "native_count": 12,
       "native_avg": 4.9167,
-      "syndicated_count": 50,
-      "syndicated_avg": 4.92,
+      "syndicated_count": 51,
+      "syndicated_avg": 4.902,
       "removed": false
     },
     {
@@ -7284,10 +7284,10 @@
         "0752113504745"
       ],
       "model_numbers": [],
-      "native_count": 125,
-      "native_avg": 4.912,
-      "syndicated_count": 138,
-      "syndicated_avg": 4.913,
+      "native_count": 126,
+      "native_avg": 4.9127,
+      "syndicated_count": 139,
+      "syndicated_avg": 4.9137,
       "removed": false
     },
     {
@@ -7781,8 +7781,8 @@
       "model_numbers": [],
       "native_count": 5,
       "native_avg": 5,
-      "syndicated_count": 138,
-      "syndicated_avg": 4.913,
+      "syndicated_count": 139,
+      "syndicated_avg": 4.9137,
       "removed": false
     },
     {
@@ -7826,8 +7826,8 @@
       "model_numbers": [],
       "native_count": 3,
       "native_avg": 5,
-      "syndicated_count": 138,
-      "syndicated_avg": 4.913,
+      "syndicated_count": 139,
+      "syndicated_avg": 4.9137,
       "removed": false
     },
     {
@@ -8085,8 +8085,8 @@
       "model_numbers": [],
       "native_count": 2,
       "native_avg": 4.5,
-      "syndicated_count": 138,
-      "syndicated_avg": 4.913,
+      "syndicated_count": 139,
+      "syndicated_avg": 4.9137,
       "removed": false
     },
     {
@@ -8115,10 +8115,10 @@
         "0752113504769"
       ],
       "model_numbers": [],
-      "native_count": 33,
-      "native_avg": 4.9697,
-      "syndicated_count": 63,
-      "syndicated_avg": 4.9048,
+      "native_count": 34,
+      "native_avg": 4.9706,
+      "syndicated_count": 64,
+      "syndicated_avg": 4.9062,
       "removed": false
     },
     {
@@ -8149,8 +8149,8 @@
       "model_numbers": [],
       "native_count": 15,
       "native_avg": 4.8667,
-      "syndicated_count": 63,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 64,
+      "syndicated_avg": 4.9062,
       "removed": false
     },
     {
@@ -10996,8 +10996,8 @@
       "model_numbers": [],
       "native_count": 15,
       "native_avg": 4.8,
-      "syndicated_count": 63,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 64,
+      "syndicated_avg": 4.9062,
       "removed": false
     },
     {
@@ -11058,8 +11058,8 @@
       "model_numbers": [],
       "native_count": 3,
       "native_avg": 5,
-      "syndicated_count": 138,
-      "syndicated_avg": 4.913,
+      "syndicated_count": 139,
+      "syndicated_avg": 4.9137,
       "removed": false
     },
     {
