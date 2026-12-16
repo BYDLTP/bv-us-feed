@@ -1,10 +1,10 @@
 {
   "source": "backyarddiscovery",
   "feed_schema": "bazaarvoice SyndicationFeed/5.6",
-  "feed_extract_date": "2026-12-14T00:00:00.000Z",
-  "generated_at": "2026-12-15T11:19:11.152Z",
-  "product_count": 375,
-  "with_upc": 236,
+  "feed_extract_date": "2026-12-15T00:00:00.000Z",
+  "generated_at": "2026-12-16T11:16:16.401Z",
+  "product_count": 376,
+  "with_upc": 237,
   "with_mpn": 317,
   "note": "native_count = reviews collected directly by Backyard Discovery (baseline for syndication out to retailers). syndicated_count = native + syndicated-in. Match products to retailer PDPs by UPC/MPN; a retailer count far below native_count suggests broken syndication.",
   "products": [
@@ -878,10 +878,10 @@
       ],
       "eans": [],
       "model_numbers": [],
-      "native_count": 97,
-      "native_avg": 4.4948,
-      "syndicated_count": 99,
-      "syndicated_avg": 4.505,
+      "native_count": 98,
+      "native_avg": 4.5,
+      "syndicated_count": 100,
+      "syndicated_avg": 4.51,
       "removed": false
     },
     {
@@ -1376,8 +1376,8 @@
       "model_numbers": [],
       "native_count": 147,
       "native_avg": 4.9116,
-      "syndicated_count": 819,
-      "syndicated_avg": 4.895,
+      "syndicated_count": 820,
+      "syndicated_avg": 4.8951,
       "removed": false
     },
     {
@@ -3389,8 +3389,8 @@
       "model_numbers": [],
       "native_count": 251,
       "native_avg": 4.8845,
-      "syndicated_count": 819,
-      "syndicated_avg": 4.895,
+      "syndicated_count": 820,
+      "syndicated_avg": 4.8951,
       "removed": false
     },
     {
@@ -4522,8 +4522,8 @@
       "model_numbers": [],
       "native_count": 113,
       "native_avg": 4.9823,
-      "syndicated_count": 702,
-      "syndicated_avg": 4.8989,
+      "syndicated_count": 703,
+      "syndicated_avg": 4.899,
       "removed": false
     },
     {
@@ -4795,8 +4795,8 @@
       "model_numbers": [],
       "native_count": 77,
       "native_avg": 4.8442,
-      "syndicated_count": 702,
-      "syndicated_avg": 4.8989,
+      "syndicated_count": 703,
+      "syndicated_avg": 4.899,
       "removed": false
     },
     {
@@ -4903,8 +4903,8 @@
       "model_numbers": [],
       "native_count": 19,
       "native_avg": 4.9474,
-      "syndicated_count": 702,
-      "syndicated_avg": 4.8989,
+      "syndicated_count": 703,
+      "syndicated_avg": 4.899,
       "removed": false
     },
     {
@@ -4927,10 +4927,10 @@
         "0752113404090"
       ],
       "model_numbers": [],
-      "native_count": 173,
-      "native_avg": 4.8902,
-      "syndicated_count": 174,
-      "syndicated_avg": 4.8908,
+      "native_count": 174,
+      "native_avg": 4.8908,
+      "syndicated_count": 175,
+      "syndicated_avg": 4.8914,
       "removed": false
     },
     {
@@ -5178,8 +5178,8 @@
       "model_numbers": [],
       "native_count": 30,
       "native_avg": 4.9667,
-      "syndicated_count": 702,
-      "syndicated_avg": 4.8989,
+      "syndicated_count": 703,
+      "syndicated_avg": 4.899,
       "removed": false
     },
     {
@@ -5257,10 +5257,10 @@
       ],
       "eans": [],
       "model_numbers": [],
-      "native_count": 21,
-      "native_avg": 4.8571,
-      "syndicated_count": 22,
-      "syndicated_avg": 4.8636,
+      "native_count": 22,
+      "native_avg": 4.7727,
+      "syndicated_count": 23,
+      "syndicated_avg": 4.7826,
       "removed": false
     },
     {
@@ -6348,10 +6348,10 @@
         "0752113406179"
       ],
       "model_numbers": [],
-      "native_count": 13,
-      "native_avg": 4.8462,
-      "syndicated_count": 701,
-      "syndicated_avg": 4.8987,
+      "native_count": 14,
+      "native_avg": 4.8571,
+      "syndicated_count": 702,
+      "syndicated_avg": 4.8989,
       "removed": false
     },
     {
@@ -6410,8 +6410,8 @@
       "model_numbers": [],
       "native_count": 48,
       "native_avg": 4.7708,
-      "syndicated_count": 701,
-      "syndicated_avg": 4.8987,
+      "syndicated_count": 702,
+      "syndicated_avg": 4.8989,
       "removed": false
     },
     {
@@ -10510,8 +10510,8 @@
       "model_numbers": [],
       "native_count": 2,
       "native_avg": 5,
-      "syndicated_count": 99,
-      "syndicated_avg": 4.5051,
+      "syndicated_count": 100,
+      "syndicated_avg": 4.51,
       "removed": false
     },
     {
@@ -10744,8 +10744,8 @@
       "model_numbers": [],
       "native_count": 1,
       "native_avg": 5,
-      "syndicated_count": 174,
-      "syndicated_avg": 4.8908,
+      "syndicated_count": 175,
+      "syndicated_avg": 4.8914,
       "removed": false
     },
     {
@@ -11493,6 +11493,33 @@
       "native_avg": 5,
       "syndicated_count": 16,
       "syndicated_avg": 5,
+      "removed": false
+    },
+    {
+      "product_id": "8865345437831",
+      "title": "14x10 Glenmore Gazebo",
+      "url": "https://www.backyarddiscovery.com/products/14x10-glenmore-gazebo",
+      "category": "GAZEBO - Wood",
+      "upcs": [
+        "752113396043",
+        "752113600522",
+        "752113196575",
+        "752113690523",
+        "752113680524",
+        "752113306042",
+        "752113186576",
+        "752113106574",
+        "752113376045",
+        "752113176577",
+        "752113386044"
+      ],
+      "mpns": [],
+      "eans": [],
+      "model_numbers": [],
+      "native_count": 0,
+      "native_avg": null,
+      "syndicated_count": 1420,
+      "syndicated_avg": 4.8408,
       "removed": false
     },
     {
