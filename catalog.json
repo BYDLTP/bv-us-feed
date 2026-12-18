@@ -1,10 +1,10 @@
 {
   "source": "backyarddiscovery",
   "feed_schema": "bazaarvoice SyndicationFeed/5.6",
-  "feed_extract_date": "2026-12-16T00:00:00.000Z",
-  "generated_at": "2026-12-17T11:16:50.770Z",
-  "product_count": 376,
-  "with_upc": 237,
+  "feed_extract_date": "2026-12-17T00:00:00.000Z",
+  "generated_at": "2026-12-18T11:15:25.154Z",
+  "product_count": 377,
+  "with_upc": 238,
   "with_mpn": 317,
   "note": "native_count = reviews collected directly by Backyard Discovery (baseline for syndication out to retailers). syndicated_count = native + syndicated-in. Match products to retailer PDPs by UPC/MPN; a retailer count far below native_count suggests broken syndication.",
   "products": [
@@ -28,10 +28,10 @@
       ],
       "eans": [],
       "model_numbers": [],
-      "native_count": 188,
-      "native_avg": 4.6543,
-      "syndicated_count": 191,
-      "syndicated_avg": 4.644,
+      "native_count": 189,
+      "native_avg": 4.6349,
+      "syndicated_count": 192,
+      "syndicated_avg": 4.625,
       "removed": false
     },
     {
@@ -281,10 +281,10 @@
         "0113102802769"
       ],
       "model_numbers": [],
-      "native_count": 174,
-      "native_avg": 4.4425,
-      "syndicated_count": 175,
-      "syndicated_avg": 4.4457,
+      "native_count": 175,
+      "native_avg": 4.4457,
+      "syndicated_count": 176,
+      "syndicated_avg": 4.4489,
       "removed": false
     },
     {
@@ -1528,10 +1528,10 @@
         "0752113105096"
       ],
       "model_numbers": [],
-      "native_count": 0,
-      "native_avg": null,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "native_count": 45,
+      "native_avg": 4.9333,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -1607,10 +1607,10 @@
         "0752113105096"
       ],
       "model_numbers": [],
-      "native_count": 0,
-      "native_avg": null,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "native_count": 39,
+      "native_avg": 4.8974,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -1711,10 +1711,10 @@
         "0752113105096"
       ],
       "model_numbers": [],
-      "native_count": 1,
-      "native_avg": 5,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "native_count": 42,
+      "native_avg": 4.9524,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -1790,10 +1790,10 @@
         "0752113105096"
       ],
       "model_numbers": [],
-      "native_count": 0,
-      "native_avg": null,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "native_count": 20,
+      "native_avg": 4.95,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -1869,10 +1869,10 @@
         "0752113105096"
       ],
       "model_numbers": [],
-      "native_count": 1,
-      "native_avg": 5,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "native_count": 21,
+      "native_avg": 4.9048,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -1948,10 +1948,10 @@
         "0752113105096"
       ],
       "model_numbers": [],
-      "native_count": 2,
-      "native_avg": 5,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "native_count": 26,
+      "native_avg": 4.8077,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -3503,10 +3503,10 @@
         "0752113105096"
       ],
       "model_numbers": [],
-      "native_count": 0,
-      "native_avg": null,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "native_count": 9,
+      "native_avg": 5,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -3584,8 +3584,8 @@
       "model_numbers": [],
       "native_count": 15,
       "native_avg": 4.8667,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -3709,10 +3709,10 @@
         "0752113105096"
       ],
       "model_numbers": [],
-      "native_count": 1,
-      "native_avg": 5,
-      "syndicated_count": 96,
-      "syndicated_avg": 4.8958,
+      "native_count": 18,
+      "native_avg": 4.9444,
+      "syndicated_count": 311,
+      "syndicated_avg": 4.91,
       "removed": false
     },
     {
@@ -7172,9 +7172,9 @@
         "0752113506121"
       ],
       "model_numbers": [],
-      "native_count": 0,
-      "native_avg": null,
-      "syndicated_count": 2,
+      "native_count": 1,
+      "native_avg": 5,
+      "syndicated_count": 6,
       "syndicated_avg": 5,
       "removed": false
     },
@@ -7206,9 +7206,9 @@
         "0752113506121"
       ],
       "model_numbers": [],
-      "native_count": 2,
+      "native_count": 5,
       "native_avg": 5,
-      "syndicated_count": 2,
+      "syndicated_count": 6,
       "syndicated_avg": 5,
       "removed": false
     },
@@ -7241,7 +7241,7 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 2,
+      "syndicated_count": 6,
       "syndicated_avg": 5,
       "removed": false
     },
@@ -8117,8 +8117,8 @@
       "model_numbers": [],
       "native_count": 34,
       "native_avg": 4.9706,
-      "syndicated_count": 64,
-      "syndicated_avg": 4.9062,
+      "syndicated_count": 65,
+      "syndicated_avg": 4.9077,
       "removed": false
     },
     {
@@ -8149,8 +8149,8 @@
       "model_numbers": [],
       "native_count": 15,
       "native_avg": 4.8667,
-      "syndicated_count": 64,
-      "syndicated_avg": 4.9062,
+      "syndicated_count": 65,
+      "syndicated_avg": 4.9077,
       "removed": false
     },
     {
@@ -8207,10 +8207,10 @@
       "mpns": [],
       "eans": [],
       "model_numbers": [],
-      "native_count": 1,
+      "native_count": 4,
       "native_avg": 5,
-      "syndicated_count": 2,
-      "syndicated_avg": 4.5,
+      "syndicated_count": 12,
+      "syndicated_avg": 4.8333,
       "removed": false
     },
     {
@@ -8239,10 +8239,10 @@
       "mpns": [],
       "eans": [],
       "model_numbers": [],
-      "native_count": 1,
-      "native_avg": 4,
-      "syndicated_count": 2,
-      "syndicated_avg": 4.5,
+      "native_count": 4,
+      "native_avg": 4.5,
+      "syndicated_count": 12,
+      "syndicated_avg": 4.8333,
       "removed": false
     },
     {
@@ -8271,10 +8271,10 @@
       "mpns": [],
       "eans": [],
       "model_numbers": [],
-      "native_count": 0,
-      "native_avg": null,
-      "syndicated_count": 2,
-      "syndicated_avg": 4.5,
+      "native_count": 1,
+      "native_avg": 5,
+      "syndicated_count": 12,
+      "syndicated_avg": 4.8333,
       "removed": false
     },
     {
@@ -8303,10 +8303,10 @@
       "mpns": [],
       "eans": [],
       "model_numbers": [],
-      "native_count": 0,
-      "native_avg": null,
-      "syndicated_count": 2,
-      "syndicated_avg": 4.5,
+      "native_count": 3,
+      "native_avg": 5,
+      "syndicated_count": 12,
+      "syndicated_avg": 4.8333,
       "removed": false
     },
     {
@@ -8657,8 +8657,8 @@
       "model_numbers": [],
       "native_count": 1,
       "native_avg": 5,
-      "syndicated_count": 21,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 236,
+      "syndicated_avg": 4.9153,
       "removed": false
     },
     {
@@ -8674,8 +8674,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 21,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 236,
+      "syndicated_avg": 4.9153,
       "removed": false
     },
     {
@@ -9201,8 +9201,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 21,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 236,
+      "syndicated_avg": 4.9153,
       "removed": false
     },
     {
@@ -9626,8 +9626,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 21,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 236,
+      "syndicated_avg": 4.9153,
       "removed": false
     },
     {
@@ -9643,8 +9643,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 21,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 236,
+      "syndicated_avg": 4.9153,
       "removed": false
     },
     {
@@ -9694,8 +9694,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 21,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 236,
+      "syndicated_avg": 4.9153,
       "removed": false
     },
     {
@@ -9796,8 +9796,8 @@
       "model_numbers": [],
       "native_count": 1,
       "native_avg": 5,
-      "syndicated_count": 175,
-      "syndicated_avg": 4.4457,
+      "syndicated_count": 176,
+      "syndicated_avg": 4.4489,
       "removed": false
     },
     {
@@ -10000,8 +10000,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 21,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 236,
+      "syndicated_avg": 4.9153,
       "removed": false
     },
     {
@@ -10187,8 +10187,8 @@
       "model_numbers": [],
       "native_count": 0,
       "native_avg": null,
-      "syndicated_count": 21,
-      "syndicated_avg": 4.9048,
+      "syndicated_count": 236,
+      "syndicated_avg": 4.9153,
       "removed": false
     },
     {
@@ -10994,10 +10994,10 @@
         "0752113600096"
       ],
       "model_numbers": [],
-      "native_count": 15,
-      "native_avg": 4.8,
-      "syndicated_count": 64,
-      "syndicated_avg": 4.9062,
+      "native_count": 16,
+      "native_avg": 4.8125,
+      "syndicated_count": 65,
+      "syndicated_avg": 4.9077,
       "removed": false
     },
     {
@@ -11520,6 +11520,38 @@
       "native_avg": null,
       "syndicated_count": 1420,
       "syndicated_avg": 4.8408,
+      "removed": false
+    },
+    {
+      "product_id": "9013962145927",
+      "title": "12x8 Larkspur Metal Greenhouse",
+      "url": "https://www.backyarddiscovery.com/products/12x8-larkspur-metal-greenhouse",
+      "category": "Greenhouses",
+      "upcs": [
+        "752113690899",
+        "752113474215",
+        "752113494213",
+        "752113691421",
+        "752113691247",
+        "752113600898",
+        "752113484214",
+        "752113601246",
+        "752113601420",
+        "752113681248",
+        "752113681422",
+        "752113680890",
+        "752113404212"
+      ],
+      "mpns": [],
+      "eans": [
+        "0752113691247",
+        "0752113600898"
+      ],
+      "model_numbers": [],
+      "native_count": 0,
+      "native_avg": null,
+      "syndicated_count": 12,
+      "syndicated_avg": 5,
       "removed": false
     },
     {
