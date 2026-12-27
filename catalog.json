@@ -1,8 +1,8 @@
 {
   "source": "backyarddiscovery",
   "feed_schema": "bazaarvoice SyndicationFeed/5.6",
-  "feed_extract_date": "2026-12-25T00:00:00.000Z",
-  "generated_at": "2026-12-26T11:16:40.556Z",
+  "feed_extract_date": "2026-12-26T00:00:00.000Z",
+  "generated_at": "2026-12-27T11:17:07.047Z",
   "product_count": 377,
   "with_upc": 238,
   "with_mpn": 317,
